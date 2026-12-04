@@ -2,16 +2,10 @@ pipeline {
   agent {label 'master'}
   stages {
     stage('Run Script') {
-      step {
+      steps {
         sh 'chmod +x ./deploy.sh'
         sh './deploy.sh'
       }
-    }
+   }
   }
-  post {
-    success {
-    }
-    failure {
-    }
-  }  
 }
